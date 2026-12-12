@@ -54,7 +54,7 @@ class TheDifference
 <p align="center">
   <a href="https://facebook.com/mrred8"><img src="https://img.shields.io/badge/Facebook-0d0d0f?style=for-the-badge&logo=facebook&logoColor=ff4d5a" alt="Facebook"/></a>
   <a href="https://instagram.com/mrgamingnet"><img src="https://img.shields.io/badge/Instagram-0d0d0f?style=for-the-badge&logo=instagram&logoColor=ff4d5a" alt="Instagram"/></a>
-  <a href="https://discord.com/users/DISCORD_ID"><img src="https://img.shields.io/badge/Discord-0d0d0f?style=for-the-badge&logo=discord&logoColor=ff4d5a" alt="Discord"/></a>
+  <a href="https://discord.com/users/464141189348720640"><img src="https://img.shields.io/badge/Discord-0d0d0f?style=for-the-badge&logo=discord&logoColor=ff4d5a" alt="Discord"/></a>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3a0a0e,100:ff2a3a&height=110&section=footer" width="100%"/>
